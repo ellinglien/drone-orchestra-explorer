@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T15:13:36.504Z",
+  "generated": "2026-11-29T15:16:14.674Z",
   "months": [
     {
       "id": "2026-11",
       "name": "November 2026",
       "theme": null,
-      "droneCount": 7,
+      "droneCount": 8,
       "drones": [
         {
           "driveFileId": "1uJzH1xnzSi6sXCZELSRlobw_HzYZrUF7",
@@ -24,6 +24,12 @@
           "artist": "Deluge",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-11/deluge-metamere-rain-drone.mp3",
           "originalFilename": "Deluge - Metamere - Rain Drone.wav"
+        },
+        {
+          "driveFileId": "1H6GohW30L6cuJoqVnH-eKsu_D35IbdnZ",
+          "artist": "DO Nov 20 Rain",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-11/do-nov-20-rain-mikey.mp3",
+          "originalFilename": "DO Nov 20 Rain - Mikey.wav"
         },
         {
           "driveFileId": "1yGH8vSEn8Z81Ws4R2m7n8Nm_NimdJIuc",
