@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-13T21:02:30.425Z",
+  "generated": "2026-12-15T00:55:21.452Z",
   "months": [
+    {
+      "id": "2026-12",
+      "name": "December 2026",
+      "theme": null,
+      "droneCount": 1,
+      "drones": [
+        {
+          "driveFileId": "1qVJEjieNugCSIjJxS0DKmxgWMvVPCNYi",
+          "artist": "ellipses",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/ellipses-symphony-for-the-lost-and-found.mp3",
+          "originalFilename": "ellipses - symphony for the lost and found.wav"
+        }
+      ]
+    },
     {
       "id": "2026-11",
       "name": "November 2026",
