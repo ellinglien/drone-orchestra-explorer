@@ -1,12 +1,18 @@
 {
-  "generated": "2026-12-23T13:18:41.249Z",
+  "generated": "2026-12-24T13:28:24.141Z",
   "months": [
     {
       "id": "2026-12",
       "name": "December 2026",
       "theme": null,
-      "droneCount": 1,
+      "droneCount": 2,
       "drones": [
+        {
+          "driveFileId": "1hbaOkOxrhoy5QcEqJptdNbVKrUr36wgv",
+          "artist": "December 2026 Drone AMUC (D Majestic",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/december-2026-drone-amuc-d-majestic-mach-iii.mp3",
+          "originalFilename": "December 2026 Drone AMUC (D Majestic - Mach III).WAV"
+        },
         {
           "driveFileId": "1qVJEjieNugCSIjJxS0DKmxgWMvVPCNYi",
           "artist": "ellipses",
