@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T12:54:46.905Z",
+  "generated": "2026-12-28T15:51:25.726Z",
   "months": [
     {
       "id": "2026-12",
       "name": "December 2026",
       "theme": null,
-      "droneCount": 3,
+      "droneCount": 5,
       "drones": [
         {
           "driveFileId": "1hbaOkOxrhoy5QcEqJptdNbVKrUr36wgv",
@@ -14,10 +14,22 @@
           "originalFilename": "December 2026 Drone AMUC (D Majestic - Mach III).WAV"
         },
         {
+          "driveFileId": "148a6TRGkOqqJJ54V5Jouka56SmuUM0H4",
+          "artist": "DO Dec 26 Triumph-Mikey",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/do-dec-26-triumph-mikey.mp3",
+          "originalFilename": "DO Dec 26 Triumph-Mikey.wav"
+        },
+        {
           "driveFileId": "1qVJEjieNugCSIjJxS0DKmxgWMvVPCNYi",
           "artist": "ellipses",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/ellipses-symphony-for-the-lost-and-found.mp3",
           "originalFilename": "ellipses - symphony for the lost and found.wav"
+        },
+        {
+          "driveFileId": "1PpBnlDfaLAJGRHBjeRTjwi5rPHON49Tg",
+          "artist": "Hogard",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/hogard-dec26-tryumphd.mp3",
+          "originalFilename": "Hogard_Dec26_tryumphD.wav"
         },
         {
           "driveFileId": "14NU-ooJkwmIRAru6SeCCYmhs8fIJIXTX",
