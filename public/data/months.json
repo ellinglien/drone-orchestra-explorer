@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T15:51:25.726Z",
+  "generated": "2026-12-29T14:42:41.990Z",
   "months": [
     {
       "id": "2026-12",
@@ -7,6 +7,12 @@
       "theme": null,
       "droneCount": 5,
       "drones": [
+        {
+          "driveFileId": "1pwqujNzbUy4wqe3pBrjTYd76u-Flfh4I",
+          "artist": "Corrected Low D Drone",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/corrected-low-d-drone-kevyspice-dec2026.mp3",
+          "originalFilename": "Corrected Low D Drone - Kevyspice - Dec2026.wav"
+        },
         {
           "driveFileId": "1hbaOkOxrhoy5QcEqJptdNbVKrUr36wgv",
           "artist": "December 2026 Drone AMUC (D Majestic",
@@ -30,12 +36,6 @@
           "artist": "Hogard",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/hogard-dec26-tryumphd.mp3",
           "originalFilename": "Hogard_Dec26_tryumphD.wav"
-        },
-        {
-          "driveFileId": "14NU-ooJkwmIRAru6SeCCYmhs8fIJIXTX",
-          "artist": "Low D Drone",
-          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/low-d-drone-kevyspice-dec2026.mp3",
-          "originalFilename": "Low D Drone - Kevyspice - Dec2026.wav"
         }
       ]
     },
