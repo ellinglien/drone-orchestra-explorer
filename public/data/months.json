@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T13:50:30.663Z",
+  "generated": "2026-12-31T14:01:27.494Z",
   "months": [
     {
       "id": "2026-12",
       "name": "December 2026",
       "theme": null,
-      "droneCount": 5,
+      "droneCount": 6,
       "drones": [
         {
           "driveFileId": "1pwqujNzbUy4wqe3pBrjTYd76u-Flfh4I",
@@ -32,7 +32,13 @@
           "originalFilename": "ellipses - symphony for the lost and found.wav"
         },
         {
-          "driveFileId": "1PpBnlDfaLAJGRHBjeRTjwi5rPHON49Tg",
+          "driveFileId": "1bF1jufCmeJhoysRtu59vT9_k0F0zvTqH",
+          "artist": "Hogard",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/hogard-dec26-tryumphd.mp3",
+          "originalFilename": "Hogard_Dec26_tryumphD.wav"
+        },
+        {
+          "driveFileId": "1g6vG5lFbxKf7--kQFXhT7vTzHIaHrQk",
           "artist": "Hogard",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/hogard-dec26-tryumphd.mp3",
           "originalFilename": "Hogard_Dec26_tryumphD.wav"
@@ -152,7 +158,7 @@
           "originalFilename": "D Xavier MacKinna - A Major Team Effort.wav"
         },
         {
-          "driveFileId": "1kgPQ_hLYBp6AqRd9ysP4Fey-8vgMZfdr",
+          "driveFileId": "1miEplvGNFzxLEk7Mxanzb8QQ5gPO1qcA",
           "artist": "HogardSep26Liminalia",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-09/hogardsep26liminalia.mp3",
           "originalFilename": "HogardSep26Liminalia.wav"
@@ -187,7 +193,7 @@
       "id": "2026-08",
       "name": "August 2026",
       "theme": null,
-      "droneCount": 7,
+      "droneCount": 8,
       "drones": [
         {
           "driveFileId": "1ZjakLfkDBdW4X05xd8WP227MbjH791mG",
@@ -208,7 +214,13 @@
           "originalFilename": "DO Aug 26 Tom Drones - Mikey Hogan.wav"
         },
         {
-          "driveFileId": "1p0eBCdZSdBbu0hqav_0pYeHVI6uqHUal",
+          "driveFileId": "1ji0HieSxj5HFxdp3czGtuJOyRBJV1sKf",
+          "artist": "Hogard",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-08/hogard-droneaug26tomdronesinc.mp3",
+          "originalFilename": "Hogard_droneAug26TomDronesInC.wav"
+        },
+        {
+          "driveFileId": "1Kgcwde4R4fghA5lz9XAmGa5RZ7ywaWM",
           "artist": "Hogard",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-08/hogard-droneaug26tomdronesinc.mp3",
           "originalFilename": "Hogard_droneAug26TomDronesInC.wav"
@@ -246,7 +258,7 @@
           "originalFilename": "GTR 1_05.wav"
         },
         {
-          "driveFileId": "1KB7Uuvimdq5dzldbtF_2A5fvopGhb9ut",
+          "driveFileId": "1IYV9dlcuzIC9fxKpCp_Mp3lZO9uBz7J0",
           "artist": "HogardJuly26DroneDoug",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-07/hogardjuly26dronedoug.mp3",
           "originalFilename": "HogardJuly26DroneDoug.wav"
@@ -263,7 +275,7 @@
       "id": "2026-06",
       "name": "June 2026",
       "theme": null,
-      "droneCount": 8,
+      "droneCount": 9,
       "drones": [
         {
           "artist": "20260618",
@@ -299,7 +311,13 @@
           "artist": "HogardJune26dronedrumtime",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-06/hogardjune26dronedrumtime.mp3",
           "originalFilename": "HogardJune26dronedrumtime.wav",
-          "driveFileId": "1K_wEoYvHt4bhwtKE6J0mcWR_uaF4Rg11"
+          "driveFileId": "1NgxxRFg1Z2_A87qdR4QI6Okzx2VIN93T"
+        },
+        {
+          "artist": "HogardJune26dronedrumtime",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-06/hogardjune26dronedrumtime.mp3",
+          "originalFilename": "HogardJune26dronedrumtime.wav",
+          "driveFileId": "1nEqoZ5zFu3fBnsNGeGa_I9Hn4h3-ncg"
         },
         {
           "artist": "kerning man drum drone",
@@ -319,7 +337,7 @@
       "id": "2026-05",
       "name": "May 2026",
       "theme": null,
-      "droneCount": 8,
+      "droneCount": 9,
       "drones": [
         {
           "artist": "20260524",
@@ -361,7 +379,13 @@
           "artist": "DroneOrchMay26-Hogard-hang",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-05/droneorchmay26-hogard-hang.mp3",
           "originalFilename": "DroneOrchMay26-Hogard-hang.wav",
-          "driveFileId": "10LwGaM3dChWFjnWmFic-4w2Wr8z8PI12"
+          "driveFileId": "10keIYNm1TSIkeqPWYtyJLbzh2ZBqtehh"
+        },
+        {
+          "artist": "DroneOrchMay26-Hogard-hang",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-05/droneorchmay26-hogard-hang.mp3",
+          "originalFilename": "DroneOrchMay26-Hogard-hang.wav",
+          "driveFileId": "1-GbLgLNT0LPpTLKWcsesApzXIoPNlkU"
         },
         {
           "artist": "REM Drone Orchestra 2026-05",
@@ -375,7 +399,7 @@
       "id": "2026-04",
       "name": "April 2026",
       "theme": null,
-      "droneCount": 7,
+      "droneCount": 8,
       "drones": [
         {
           "artist": "20260325",
@@ -405,7 +429,13 @@
           "artist": "26AprDO-Hogard-foundinfogcollision",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-04/26aprdo-hogard-foundinfogcollision.mp3",
           "originalFilename": "26AprDO-Hogard-foundinfogcollision.wav",
-          "driveFileId": "1NSL5CNciakcSmxwgKGT7Zg9EnopM9EuR"
+          "driveFileId": "1L6i1OYWaM5fJNoLrhzKWeAqnViU8rkcQ"
+        },
+        {
+          "artist": "26AprDO-Hogard-foundinfogcollision",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-04/26aprdo-hogard-foundinfogcollision.mp3",
+          "originalFilename": "26AprDO-Hogard-foundinfogcollision.wav",
+          "driveFileId": "1wRJCd9vDe9r2Qxy2IKslEKMK2sQxzbs"
         },
         {
           "artist": "DO Apr 26 Mikey-Mist",
@@ -484,7 +514,7 @@
           "originalFilename": "2026february-Poloma.wav"
         },
         {
-          "driveFileId": "1EEASZqKka6BEXpX9V30I_D9mDKNytMNr",
+          "driveFileId": "1TZZTpdXNNIh4cgMGDswjfPgT42MXq-EK",
           "artist": "Hogard-drone-Freb2026",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-02/hogard-drone-freb2026.mp3",
           "originalFilename": "Hogard-drone-Freb2026.wav"
