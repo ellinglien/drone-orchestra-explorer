@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T14:01:27.494Z",
+  "generated": "2027-01-01T14:41:51.650Z",
   "months": [
     {
       "id": "2026-12",
       "name": "December 2026",
       "theme": null,
-      "droneCount": 6,
+      "droneCount": 7,
       "drones": [
         {
           "driveFileId": "1pwqujNzbUy4wqe3pBrjTYd76u-Flfh4I",
@@ -18,6 +18,12 @@
           "artist": "December 2026 Drone AMUC (D Majestic",
           "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/december-2026-drone-amuc-d-majestic-mach-iii.mp3",
           "originalFilename": "December 2026 Drone AMUC (D Majestic - Mach III).WAV"
+        },
+        {
+          "driveFileId": "1huQrApPCjrz9s78q2n7tDOl3UDGAlj8m",
+          "artist": "DO Dec 26 Coyote Senate",
+          "url": "https://rpm3.nyc3.cdn.digitaloceanspaces.com/drone-orchestra/2026-12/do-dec-26-coyote-senate-1.mp3",
+          "originalFilename": "DO Dec 26 Coyote Senate_1.wav"
         },
         {
           "driveFileId": "148a6TRGkOqqJJ54V5Jouka56SmuUM0H4",
